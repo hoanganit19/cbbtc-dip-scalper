@@ -1,0 +1,8 @@
+# Secrets and local artifacts: never commit these.
+.env
+.env.*
+*keypair*.json
+wallet.json
+*.tar.gz
+node_modules/
+.DS_Store
